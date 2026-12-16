@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1029" height="798" viewBox="0 0 1029 798" role="img" aria-label="GitHub dashboard card for Laronious">
+<title>Laronious — zsh</title>
+<defs>
+<style>
+  .p0 { opacity: 0; animation: reveal 0.18s ease-out 1.15s forwards; }
+  .p1 { opacity: 0; animation: reveal 0.18s ease-out 1.27s forwards; }
+  .p2 { opacity: 0; animation: reveal 0.18s ease-out 1.39s forwards; }
+  .p3 { opacity: 0; animation: reveal 0.18s ease-out 1.51s forwards; }
+  .p4 { opacity: 0; animation: reveal 0.18s ease-out 1.63s forwards; }
+  .bar { opacity: 0; animation: reveal 0.18s ease-out 1.75s forwards; }
+  .typing-cursor { animation: hide-cursor 0.01s linear 1s forwards; }
+  @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes hide-cursor { to { opacity: 0; } }
+  
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+    [clip-path] { clip-path: none !important; }
+    [class*="line-"], .log-row, .list-row, .p0, .p1, .p2, .p3, .p4, .bar { opacity: 1 !important; }
+    .typing-cursor { visibility: hidden !important; }
+    .cursor { visibility: visible !important; opacity: 1 !important; }
+  }
+  </style>
+<clipPath id="dashboard-command-typing-clip"><rect x="237.20000000000002" y="70" width="0" height="22"><animate attributeName="width" values="0;274.8" dur="1s" fill="freeze" /></rect></clipPath>
+</defs>
+<rect x="20" y="20" width="989" height="758" rx="10" fill="#292929"/>
+<rect x="21" y="60" width="987" height="717" rx="0" fill="#1e1e1e"/>
+<rect x="21" y="21" width="987" height="40" rx="8" fill="#3a3a3a"/>
+
+      <circle cx="38" cy="40" r="6" fill="#ff5f56" />
+      <circle cx="58" cy="40" r="6" fill="#ffbd2e" />
+      <circle cx="78" cy="40" r="6" fill="#27c93f" />
+    
+<text x="514.5" y="45" font-size="13" font-family="Consolas, Menlo, monospace" fill="#a8a8a8" text-anchor="middle">Laronious — zsh</text>
+<text x="44.0" y="86" font-size="15" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Laronious@computer</text>
+<text x="195.2" y="86" font-size="15" font-family="Consolas, Menlo, monospace" fill="#61afef" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ~</text>
+<text x="220.4" y="86" font-size="15" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%</text>
+<clipPath id="loop0"><rect x="237.20000000000002" y="70" width="420.0" height="22"><animate attributeName="width" calcMode="discrete" dur="12.96s" repeatCount="indefinite" keyTimes="0.00000;0.00618;0.01235;0.01853;0.02470;0.03088;0.03705;0.04323;0.04940;0.05558;0.06175;0.06793;0.07410;0.08028;0.08645;0.09263;0.09880;0.10498;0.11115;0.11733;0.12350;0.12968;0.13585;0.14203;0.14821;0.15438;0.16056;0.16673;0.17291;0.17908;0.18526;0.19143;0.19761;0.20378;0.20996;0.21613;0.22231;0.22848;0.23466;0.24083;0.24701;0.25318;0.25936;0.26553;0.27171;0.27788;0.28406;0.29024;0.29641;0.30259;0.30876;0.45388;0.45658;0.45928;0.46198;0.46469;0.46739;0.47009;0.47279;0.47549;0.47819;0.48090;0.48360;0.48630;0.48900;0.49170;0.49440;0.49711;0.49981;0.50251;0.50521;0.50791;0.51061;0.51332;0.51602;0.51872;0.52142;0.52412;0.52682;0.52953;0.53223;0.53493;0.53763;0.54033;0.54303;0.54574;0.54844;0.55114;0.55384;0.55654;0.55924;0.56195;0.56465;0.56735;0.57005;0.57275;0.57545;0.57816;0.58086;0.58356;0.58626;0.61984" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6;126.0;134.4;142.8;151.2;159.6;168.0;176.4;184.8;193.2;201.6;210.0;218.4;226.8;235.2;243.6;252.0;260.4;268.8;277.2;285.6;294.0;302.4;310.8;319.2;327.6;336.0;344.4;352.8;361.2;369.6;378.0;386.4;394.8;403.2;411.6;420.0;411.6;403.2;394.8;386.4;378.0;369.6;361.2;352.8;344.4;336.0;327.6;319.2;310.8;302.4;294.0;285.6;277.2;268.8;260.4;252.0;243.6;235.2;226.8;218.4;210.0;201.6;193.2;184.8;176.4;168.0;159.6;151.2;142.8;134.4;126.0;117.6;109.2;100.8;92.4;84.0;75.6;67.2;58.8;50.4;42.0;33.6;25.2;16.8;8.4;0.0;0"/></rect></clipPath><text x="237.2" y="86" font-size="15" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="420.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#loop0)">Why do programmers mix up Halloween and Christmas?</text>
+<clipPath id="loop1"><rect x="237.20000000000002" y="70" width="0" height="22"><animate attributeName="width" calcMode="discrete" dur="12.96s" repeatCount="indefinite" keyTimes="0.00000;0.61984;0.62601;0.63219;0.63836;0.64454;0.65071;0.65689;0.66306;0.66924;0.67541;0.68159;0.68777;0.69394;0.70012;0.70629;0.71247;0.71864;0.72482;0.73099;0.73717;0.74334;0.74952;0.75569;0.76187;0.90699;0.90969;0.91239;0.91509;0.91779;0.92049;0.92320;0.92590;0.92860;0.93130;0.93400;0.93670;0.93941;0.94211;0.94481;0.94751;0.95021;0.95291;0.95562;0.95832;0.96102;0.96372;0.96642" values="0;0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6;126.0;134.4;142.8;151.2;159.6;168.0;176.4;184.8;193.2;184.8;176.4;168.0;159.6;151.2;142.8;134.4;126.0;117.6;109.2;100.8;92.4;84.0;75.6;67.2;58.8;50.4;42.0;33.6;25.2;16.8;8.4;0.0"/></rect></clipPath><text x="237.2" y="86" font-size="15" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="193.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#loop1)">Because Oct 31 = Dec 25</text>
+<rect x="237.20000000000002" y="73" width="8.4" height="17" fill="#c5c8c6"><animate attributeName="x" calcMode="discrete" dur="12.96s" repeatCount="indefinite" keyTimes="0.00000;0.00618;0.01235;0.01853;0.02470;0.03088;0.03705;0.04323;0.04940;0.05558;0.06175;0.06793;0.07410;0.08028;0.08645;0.09263;0.09880;0.10498;0.11115;0.11733;0.12350;0.12968;0.13585;0.14203;0.14821;0.15438;0.16056;0.16673;0.17291;0.17908;0.18526;0.19143;0.19761;0.20378;0.20996;0.21613;0.22231;0.22848;0.23466;0.24083;0.24701;0.25318;0.25936;0.26553;0.27171;0.27788;0.28406;0.29024;0.29641;0.30259;0.30876;0.45388;0.45658;0.45928;0.46198;0.46469;0.46739;0.47009;0.47279;0.47549;0.47819;0.48090;0.48360;0.48630;0.48900;0.49170;0.49440;0.49711;0.49981;0.50251;0.50521;0.50791;0.51061;0.51332;0.51602;0.51872;0.52142;0.52412;0.52682;0.52953;0.53223;0.53493;0.53763;0.54033;0.54303;0.54574;0.54844;0.55114;0.55384;0.55654;0.55924;0.56195;0.56465;0.56735;0.57005;0.57275;0.57545;0.57816;0.58086;0.58356;0.58626;0.62601;0.63219;0.63836;0.64454;0.65071;0.65689;0.66306;0.66924;0.67541;0.68159;0.68777;0.69394;0.70012;0.70629;0.71247;0.71864;0.72482;0.73099;0.73717;0.74334;0.74952;0.75569;0.76187;0.90699;0.90969;0.91239;0.91509;0.91779;0.92049;0.92320;0.92590;0.92860;0.93130;0.93400;0.93670;0.93941;0.94211;0.94481;0.94751;0.95021;0.95291;0.95562;0.95832;0.96102;0.96372;0.96642" values="238.2;246.6;255.0;263.4;271.8;280.2;288.6;297.0;305.4;313.8;322.2;330.6;339.0;347.4;355.8;364.2;372.6;381.0;389.4;397.8;406.2;414.6;423.0;431.4;439.8;448.2;456.6;465.0;473.4;481.8;490.2;498.6;507.0;515.4;523.8;532.2;540.6;549.0;557.4;565.8;574.2;582.6;591.0;599.4;607.8;616.2;624.6;633.0;641.4;649.8;658.2;649.8;641.4;633.0;624.6;616.2;607.8;599.4;591.0;582.6;574.2;565.8;557.4;549.0;540.6;532.2;523.8;515.4;507.0;498.6;490.2;481.8;473.4;465.0;456.6;448.2;439.8;431.4;423.0;414.6;406.2;397.8;389.4;381.0;372.6;364.2;355.8;347.4;339.0;330.6;322.2;313.8;305.4;297.0;288.6;280.2;271.8;263.4;255.0;246.6;238.2;246.6;255.0;263.4;271.8;280.2;288.6;297.0;305.4;313.8;322.2;330.6;339.0;347.4;355.8;364.2;372.6;381.0;389.4;397.8;406.2;414.6;423.0;431.4;423.0;414.6;406.2;397.8;389.4;381.0;372.6;364.2;355.8;347.4;339.0;330.6;322.2;313.8;305.4;297.0;288.6;280.2;271.8;263.4;255.0;246.6;238.2"/><animate attributeName="opacity" calcMode="discrete" dur="1s" repeatCount="indefinite" keyTimes="0;0.5" values="1;0"/></rect>
+<g transform="translate(0 8.5)">
+<rect class="bar" x="21" y="736" width="987" height="17" fill="#98c379"/>
+<text class="p0" x="44.0" y="103" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">┌─</text>
+<text class="p0" x="69.2" y="103" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" font-weight="700" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">0:profile</text>
+<text class="p0" x="153.2" y="103" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="277.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">────────────────────────────────┐</text>
+<text class="p1" x="430.4" y="103" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">┌─</text>
+<text class="p1" x="455.6" y="103" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1:stats</text>
+<text class="p1" x="522.8" y="103" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="462.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">──────────────────────────────────────────────────────┐</text>
+<text class="p0" x="44.0" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="102.8" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$$$$$</text>
+<text class="p0" x="422.0" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="430.4" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="455.6" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">\ /</text>
+<text class="p1" x="573.2" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c678dd" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">o-.</text>
+<text class="p1" x="707.6" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.-.</text>
+<text class="p1" x="850.4" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#56b6c2" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">|</text>
+<text class="p1" x="976.4" y="120" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="94.4" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$&amp;&amp;&amp;&amp;&amp;&amp;</text>
+<text class="p0" x="422.0" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="430.4" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="447.2" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">--*--</text>
+<text class="p1" x="497.6" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">8</text>
+<text class="p1" x="573.2" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c678dd" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">|  o</text>
+<text class="p1" x="623.6" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c678dd" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">35</text>
+<text class="p1" x="699.2" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">( ! )</text>
+<text class="p1" x="749.6" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">11</text>
+<text class="p1" x="833.6" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#56b6c2" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">| |</text>
+<text class="p1" x="875.6" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#56b6c2" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">354</text>
+<text class="p1" x="976.4" y="137" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="102.8" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$$&amp;&amp;&amp;&amp;$</text>
+<text class="p0" x="422.0" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="430.4" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="455.6" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">/ \</text>
+<text class="p1" x="497.6" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">stars</text>
+<text class="p1" x="573.2" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c678dd" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">o-&#39;</text>
+<text class="p1" x="623.6" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">pull reqs</text>
+<text class="p1" x="707.6" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&#39;-&#39;</text>
+<text class="p1" x="749.6" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">issues</text>
+<text class="p1" x="825.2" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#56b6c2" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">||||</text>
+<text class="p1" x="875.6" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">contribs/yr</text>
+<text class="p1" x="976.4" y="154" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="171" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="102.8" y="171" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$&amp;&amp;&amp;&amp;$$  XXxxxxxxX</text>
+<text class="p0" x="422.0" y="171" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="430.4" y="171" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="976.4" y="171" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="188" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="102.8" y="188" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&amp;&amp;&amp;&amp;$$$ xXXXXX+xXX$</text>
+<text class="p0" x="422.0" y="188" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p1" x="430.4" y="188" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="554.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└────────────────────────────────────────────────────────────────┘</text>
+<text class="p0" x="44.0" y="205" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="102.8" y="205" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&amp;&amp;$$$$$&amp;$Xx++X$$$$$$</text>
+<text class="p0" x="422.0" y="205" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="205" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">┌─</text>
+<text class="p2" x="455.6" y="205" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2:streak</text>
+<text class="p2" x="531.2" y="205" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="453.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">─────────────────────────────────────────────────────┐</text>
+<text class="p0" x="44.0" y="222" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="94.4" y="222" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$$$$$$$  $$XXX$$$$$X</text>
+<text class="p0" x="422.0" y="222" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="222" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="472.4" y="222" font-size="14" font-family="Consolas, Menlo, monospace" fill="#d19a66" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(</text>
+<text class="p2" x="976.4" y="222" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="94.4" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="176.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&amp;$$$$$&amp;  $&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$X</text>
+<text class="p0" x="422.0" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="464.0" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#d19a66" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">) )</text>
+<text class="p2" x="514.4" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">current</text>
+<text class="p2" x="598.4" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">longest</text>
+<text class="p2" x="707.6" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">last 30 days</text>
+<text class="p2" x="976.4" y="239" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="94.4" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="193.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$$$X$$$$$$$Xxxx+;;x$&amp;$X</text>
+<text class="p0" x="422.0" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="455.6" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#d19a66" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">( ( )</text>
+<text class="p2" x="514.4" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#d19a66" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2 days</text>
+<text class="p2" x="598.4" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">9 days</text>
+<text class="p2" x="707.6" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▁▁▁</text>
+<text class="p2" x="732.8" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">█▄</text>
+<text class="p2" x="749.6" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▁▁▁▁▁▁▁▁▁</text>
+<text class="p2" x="825.2" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▄</text>
+<text class="p2" x="833.6" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▁▁▁▁</text>
+<text class="p2" x="867.2" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▆</text>
+<text class="p2" x="875.6" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▁▁▁▁</text>
+<text class="p2" x="909.2" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">█</text>
+<text class="p2" x="917.6" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▁▁▁</text>
+<text class="p2" x="942.8" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▇▄</text>
+<text class="p2" x="976.4" y="256" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="184.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XXXX$&amp;&amp;+::::::::.:x&amp;$$</text>
+<text class="p0" x="422.0" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="464.0" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#d19a66" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">)_)</text>
+<text class="p2" x="707.6" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">30d ago</text>
+<text class="p2" x="917.6" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">today</text>
+<text class="p2" x="976.4" y="273" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="153.2" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X+::::::::::.:+&amp;&amp;$</text>
+<text class="p0" x="422.0" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="455.6" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[___]</text>
+<text class="p2" x="514.4" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[</text>
+<text class="p2" x="522.8" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#d19a66" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">###</text>
+<text class="p2" x="548.0" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">...........</text>
+<text class="p2" x="640.4" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">] 22% of best</text>
+<text class="p2" x="976.4" y="290" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="307" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="144.8" y="307" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$+::::::::::::::x&amp;$$</text>
+<text class="p0" x="422.0" y="307" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="307" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="976.4" y="307" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="324" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="144.8" y="324" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="176.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">x;::::::::::::::;$&amp;$$</text>
+<text class="p0" x="422.0" y="324" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p2" x="430.4" y="324" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="554.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└────────────────────────────────────────────────────────────────┘</text>
+<text class="p0" x="44.0" y="341" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="136.4" y="341" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="184.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X+;::::::::::::::;X&amp;&amp;$</text>
+<text class="p0" x="422.0" y="341" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="341" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">┌─</text>
+<text class="p3" x="455.6" y="341" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="193.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3:graph · last 26 weeks</text>
+<text class="p3" x="657.2" y="341" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="327.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">──────────────────────────────────────┐</text>
+<text class="p0" x="44.0" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="136.4" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="193.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X+::::::::::::::::x&amp;&amp;&amp;$</text>
+<text class="p0" x="422.0" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="489.2" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Jun</text>
+<text class="p3" x="590.0" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Aug</text>
+<text class="p3" x="674.0" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Sep</text>
+<text class="p3" x="741.2" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Oct</text>
+<text class="p3" x="808.4" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Nov</text>
+<text class="p3" x="892.4" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Dec</text>
+<text class="p3" x="976.4" y="358" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="136.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="201.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X+::::::::::::::::+&amp;&amp;&amp;&amp;$</text>
+<text class="p0" x="422.0" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="489.2" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="506.0" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="522.8" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="539.6" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="556.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="573.2" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="590.0" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="606.8" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="623.6" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="640.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="657.2" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="674.0" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="690.8" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="707.6" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="724.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="741.2" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="758.0" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="774.8" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="791.6" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="808.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="825.2" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="842.0" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="858.8" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="875.6" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="909.2" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="976.4" y="375" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="136.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="218.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X+::::::::::::::::+$&amp;&amp;&amp;&amp;$$</text>
+<text class="p0" x="422.0" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="447.2" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Mon</text>
+<text class="p3" x="489.2" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="506.0" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="522.8" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="539.6" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="556.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="573.2" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="590.0" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="606.8" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="623.6" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="640.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="657.2" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="674.0" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="690.8" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="707.6" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="724.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="741.2" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="758.0" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="774.8" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="791.6" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="808.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="825.2" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="842.0" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="858.8" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="875.6" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="909.2" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="976.4" y="392" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="144.8" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+;:::::::::::::::; &amp;&amp;&amp;&amp;$$$$</text>
+<text class="p0" x="422.0" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="489.2" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="506.0" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="522.8" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="539.6" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="556.4" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="573.2" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="590.0" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="606.8" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="623.6" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="640.4" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="657.2" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="674.0" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="690.8" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="707.6" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="724.4" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="741.2" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="758.0" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="774.8" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="791.6" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="808.4" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="825.2" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="842.0" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="858.8" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="875.6" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="909.2" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="976.4" y="409" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="153.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="218.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">;:;;;;;;;;;;;;::;   $$$$$X</text>
+<text class="p0" x="422.0" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="447.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Wed</text>
+<text class="p3" x="489.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="506.0" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="522.8" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="539.6" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="556.4" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="573.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="590.0" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="606.8" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="623.6" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="640.4" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="657.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="674.0" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="690.8" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="707.6" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="724.4" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="741.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="758.0" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="774.8" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="791.6" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="808.4" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="825.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="842.0" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="858.8" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="875.6" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="909.2" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="976.4" y="426" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="161.6" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">;+xx++;;;+++x+;</text>
+<text class="p0" x="422.0" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="489.2" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="506.0" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="522.8" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="539.6" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="556.4" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="573.2" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="590.0" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="606.8" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="623.6" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="640.4" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="657.2" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="674.0" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="690.8" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="707.6" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="724.4" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="741.2" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="758.0" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="774.8" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="791.6" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="808.4" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="825.2" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="842.0" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="858.8" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="875.6" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="976.4" y="443" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="128.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="176.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+++++++xxxxxxxxxx++++</text>
+<text class="p0" x="422.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="447.2" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Fri</text>
+<text class="p3" x="489.2" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="506.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="522.8" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="539.6" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="556.4" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="573.2" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="590.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="606.8" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="623.6" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="640.4" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="657.2" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="674.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="690.8" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="707.6" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="724.4" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="741.2" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="758.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="774.8" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="791.6" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="808.4" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="825.2" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="842.0" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="858.8" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="875.6" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="976.4" y="460" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="119.6" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="193.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">++++++++++x  +++;;;;;++</text>
+<text class="p0" x="422.0" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="489.2" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="506.0" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="522.8" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="539.6" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="556.4" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="573.2" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="590.0" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="606.8" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="623.6" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="640.4" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="657.2" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="674.0" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="690.8" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="707.6" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="724.4" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="741.2" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="758.0" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="774.8" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="791.6" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="808.4" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="825.2" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="842.0" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="858.8" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="875.6" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="976.4" y="477" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="494" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="136.4" y="494" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" font-weight="700" textLength="176.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">xxxxxxx     xxxx+++++</text>
+<text class="p0" x="422.0" y="494" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="494" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="976.4" y="494" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="422.0" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="447.2" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="243.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">266 contributions in 26 weeks</text>
+<text class="p3" x="842.0" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">less</text>
+<text class="p3" x="884.0" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#2d333b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="892.4" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0e4429" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="900.8" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#006d32" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="909.2" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#26a641" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="917.6" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#39d353" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">■</text>
+<text class="p3" x="934.4" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">more</text>
+<text class="p3" x="976.4" y="511" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="528" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="422.0" y="528" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p3" x="430.4" y="528" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="554.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└────────────────────────────────────────────────────────────────┘</text>
+<text class="p0" x="44.0" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#56b6c2" font-weight="700" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Laronious</text>
+<text class="p0" x="186.8" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@</text>
+<text class="p0" x="195.2" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#56b6c2" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">github</text>
+<text class="p0" x="422.0" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">┌─</text>
+<text class="p4" x="455.6" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">4:langs</text>
+<text class="p4" x="522.8" y="545" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="462.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">──────────────────────────────────────────────────────┐</text>
+<text class="p0" x="44.0" y="562" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="562" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">----------------</text>
+<text class="p0" x="422.0" y="562" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="562" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="976.4" y="562" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Name</text>
+<text class="p0" x="144.8" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text class="p0" x="203.6" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Lara</text>
+<text class="p0" x="422.0" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="447.2" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Python</text>
+<text class="p4" x="581.6" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#3572A5" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███████████████████████████</text>
+<text class="p4" x="808.4" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">·············</text>
+<text class="p4" x="942.8" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">22%</text>
+<text class="p4" x="976.4" y="579" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="596" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="596" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Repos</text>
+<text class="p0" x="153.2" y="596" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text class="p0" x="203.6" y="596" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">11 public</text>
+<text class="p0" x="422.0" y="596" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="596" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="976.4" y="596" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Followers</text>
+<text class="p0" x="186.8" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text class="p0" x="203.6" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">7</text>
+<text class="p0" x="422.0" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="447.2" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C++</text>
+<text class="p4" x="581.6" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#f34b7d" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███████████████████████████</text>
+<text class="p4" x="808.4" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">·············</text>
+<text class="p4" x="942.8" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">22%</text>
+<text class="p4" x="976.4" y="613" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="630" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="630" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Stars</text>
+<text class="p0" x="153.2" y="630" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text class="p0" x="203.6" y="630" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">8 earned</text>
+<text class="p0" x="422.0" y="630" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="630" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="976.4" y="630" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Since</text>
+<text class="p0" x="153.2" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text class="p0" x="203.6" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2024 (2y)</text>
+<text class="p0" x="422.0" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="447.2" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text class="p4" x="581.6" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#555555" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">█████████████</text>
+<text class="p4" x="690.8" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">···························</text>
+<text class="p4" x="942.8" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">11%</text>
+<text class="p4" x="976.4" y="647" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="664" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="664" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Top lang</text>
+<text class="p0" x="178.4" y="664" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text class="p0" x="203.6" y="664" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Python</text>
+<text class="p0" x="422.0" y="664" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="664" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="976.4" y="664" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5c07b" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Uptime</text>
+<text class="p0" x="161.6" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
+<text class="p0" x="203.6" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2d streak</text>
+<text class="p0" x="422.0" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="447.2" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Haskell</text>
+<text class="p4" x="581.6" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">█████████████</text>
+<text class="p4" x="690.8" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#5c6370" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">···························</text>
+<text class="p4" x="942.8" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">11%</text>
+<text class="p4" x="976.4" y="681" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="698" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="422.0" y="698" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="698" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="976.4" y="698" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="111.2" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#3b4252" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="136.4" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#bf616a" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="161.6" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#a3be8c" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="186.8" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#ebcb8b" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="212.0" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#81a1c1" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="237.2" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#b48ead" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="262.4" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#88c0d0" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="287.6" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#e5e9f0" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">███</text>
+<text class="p0" x="422.0" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="430.4" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p4" x="447.2" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#c5c8c6" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Other</text>
+<text class="p4" x="581.6" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">████████████████████████████████████████</text>
+<text class="p4" x="942.8" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#8b949e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">33%</text>
+<text class="p4" x="976.4" y="715" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text class="p0" x="44.0" y="732" font-size="14" font-family="Consolas, Menlo, monospace" fill="#98c379" textLength="386.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└────────────────────────────────────────────┘</text>
+<text class="p4" x="430.4" y="732" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4b5263" textLength="554.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└────────────────────────────────────────────────────────────────┘</text>
+<text class="bar" x="44.0" y="749" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0d1117" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[dash]</text>
+<text class="bar" x="102.8" y="749" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0d1117" textLength="386.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">0:profile* 1:stats  2:streak  3:graph  4:langs</text>
+<text class="bar" x="749.6" y="749" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0d1117" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&quot;Laronious&quot; 05:53 16-Dec-26</text>
+</g>
+</svg>
