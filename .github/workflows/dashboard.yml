@@ -1,0 +1,53 @@
+name: Update dashboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "6 7 * * *"
+  push:
+    paths:
+      - ".github/workflows/dashboard.yml"
+      - ".github/dashboard/**"
+
+permissions:
+  contents: write
+
+concurrency: dashboard
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate dashboard
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+          HOSTNAME_LABEL: "computer"
+          CAPTION: ""
+          ART_COLOR: "#88c0d0"
+          TEXTS: "Why do programmers mix up Halloween and Christmas? | Because Oct 31 = Dec 25"
+        run: |
+          PACKAGE=github-readme-insight-terminal-ascii
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/dash" "$PACKAGE@1.7.0"
+          SRC="$RUNNER_TEMP/dash/node_modules/$PACKAGE/src"
+          node .github/dashboard/customize.mjs "$SRC/dashboard.js" .github/dashboard/art.txt
+          node "$SRC/cli.js" \
+            --user "$PROFILE_USER" --type dashboard --theme mac --scale 1 \
+            --output dashboard.svg
+          if [ "$(grep -o "n/a" dashboard.svg | wc -l)" -gt 1 ]; then
+            echo "Some API data is missing; run the workflow again."
+            exit 1
+          fi
+      - name: Commit changes
+        run: |
+          git add dashboard.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update dashboard"
+          git pull --rebase
+          git push
